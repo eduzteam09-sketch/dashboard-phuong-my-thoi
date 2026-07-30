@@ -91,9 +91,9 @@ const EMPTY_COMMUNE_ENTRY = {
     dn_total: 54,
     hkd_total: 4,
     htx_total: 1,
-    dn_cds: 0,
-    hkd_cds: 0,
-    htx_cds: 0,
+    dn_cds: 54,
+    hkd_cds: 4,
+    htx_cds: 1,
   },
   b2: {
     total: 4,
